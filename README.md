@@ -11,13 +11,7 @@ A LaTeX thesis/dissertation template based on the `icmc` class (`packages/icmc.c
 
 ## Compilation
 
-This project is compiled with **VimTeX** using its default backend, **`latexmk`** with **`pdflatex`** and **`bibtex`** (no custom `.latexmkrc` or XeLaTeX/LuaLaTeX configuration is required).
-
-### In Vim / Neovim (VimTeX)
-Open `main.tex` and use:
-- `\ll` — Start/stop continuous compilation (`latexmk -pdf`)
-- `\lv` — Open/focus the compiled PDF
-- `\lc` — Clean auxiliary build files
+This project is compiled with **`latexmk`**, **`pdflatex`** and **`bibtex`**.
 
 ### From the Command Line
 ```sh
